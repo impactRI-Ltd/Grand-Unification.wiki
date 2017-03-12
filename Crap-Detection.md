@@ -3,3 +3,4 @@ Crap detection is a set of skills enabling us to tell accurate information from 
 ### References 
 
 + <https://dmlcentral.net/watchworthy-wednesday-check-facts-crap-detection-resources/>
++ <http://www.press-citizen.com/story/opinion/contributors/writers-group/2017/01/31/crap-detection-needed-find-truth/97100618/>
