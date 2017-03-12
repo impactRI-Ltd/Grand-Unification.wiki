@@ -12,7 +12,7 @@
 # K
 # L
 # M
-[[MetaMaps]] 
+[[Metamaps]] 
 # N
 # O
 # P
