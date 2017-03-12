@@ -1,0 +1,1 @@
+[QIARK](https://www.qiark.com/index.php) is a project by Impact RI ltd "to improve the way people think to change the way people decide."
