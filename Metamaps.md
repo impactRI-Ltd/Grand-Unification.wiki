@@ -1,0 +1,1 @@
+[Metamaps.cc](https://metamaps.cc) is a free and open source platform that supports real-time sense-making, distributed collaboration, and the creative intelligence of individuals, organizations and communities. 
